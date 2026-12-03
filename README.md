@@ -10,3 +10,4 @@
   <h4>An End-to-End PyTorch Compiler for Edge Inference.</h4>
 </div>
 
+**TorchCraft** is an open-source, end-to-end AI compiler stack for PyTorch models, built from scratch with a focus on edge inference. Its first hardware target is the [NVIDIA Jetson Orin Nano Super](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/nano-super-developer-kit/).
